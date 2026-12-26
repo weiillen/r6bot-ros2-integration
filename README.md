@@ -1,4 +1,3 @@
-<img width="617" height="467" alt="Picture1" src="https://github.com/user-attachments/assets/1e2ae171-64d7-40e4-ba36-0594a5538204" />
 [README.md](https://github.com/user-attachments/files/31240226/README.md)
 # r6bot ROS 2 Integration
 
@@ -10,6 +9,9 @@ My contribution focused on **physical assembly and ROS 2 compatibility support**
 - Helped troubleshoot a step-13 bracket / motor-orientation issue and learned to verify mechanical assumptions before changing a shared assembly pipeline.
 - Followed the ROS 2 compatibility debugging and helped reason about why adapting rrbot was more than a filename rename.
 - Connected the mechanical side of the robot with the software-side dependencies between the description, joint names, controllers, Gazebo settings, and launch configuration.
+
+<img width="617" height="467" alt="Picture1" src="https://github.com/user-attachments/assets/bf5a1698-a9fa-4246-b777-c3a4e17cf011" />
+
 ## Documentation
 
 The full project report is available as a PDF:
