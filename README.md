@@ -1,3 +1,4 @@
+<img width="617" height="467" alt="Picture1" src="https://github.com/user-attachments/assets/1e2ae171-64d7-40e4-ba36-0594a5538204" />
 [README.md](https://github.com/user-attachments/files/31240226/README.md)
 # r6bot ROS 2 Integration
 
